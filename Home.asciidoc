@@ -1,0 +1,1 @@
+Welcome to the mybatis-sql-optimizer-spring-boot-starter wiki!
